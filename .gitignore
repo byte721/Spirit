@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+
+# Node
+node_modules/
+sdk/dist/
+sdk/.turbo/
+*.log
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+.idea/
+.vscode/
+
+# Spirit
+brand_kits/
+designs/
