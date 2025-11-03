@@ -48,3 +48,4 @@ class GenerationConfig:
     def render_dimensions(self, dpi: int = 300) -> tuple[int, int]:
         return int(self.width_in * dpi), int(self.height_in * dpi)
 
+
