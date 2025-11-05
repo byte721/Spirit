@@ -71,3 +71,4 @@ def expand(user_prompt: str, config: GenerationConfig) -> ExpandedPrompt:
         notes.append(f"brand kit applied: {config.brand_kit_id}")
 
     return ExpandedPrompt(final_prompt=final, negative_prompt=negative, notes=notes)
+
