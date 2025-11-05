@@ -72,3 +72,4 @@ def expand(user_prompt: str, config: GenerationConfig) -> ExpandedPrompt:
 
     return ExpandedPrompt(final_prompt=final, negative_prompt=negative, notes=notes)
 
+
