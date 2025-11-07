@@ -71,3 +71,4 @@ class MerchGenerator:
             notes=expanded.notes,
             generated_at=datetime.utcnow(),
         )
+
