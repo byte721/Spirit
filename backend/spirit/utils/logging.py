@@ -14,3 +14,4 @@ def configure(level: str = "INFO") -> None:
     root.handlers.clear()
     root.addHandler(handler)
     root.setLevel(getattr(logging, level.upper()))
+
