@@ -107,3 +107,4 @@ class ReplicateProvider(ImageProvider):
                     raise RuntimeError(f"replicate generation failed: {p.get('error')}")
 
             raise TimeoutError("replicate generation polling timed out")
+
