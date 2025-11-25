@@ -72,3 +72,4 @@ class MerchGenerator:
             generated_at=datetime.utcnow(),
         )
 
+
