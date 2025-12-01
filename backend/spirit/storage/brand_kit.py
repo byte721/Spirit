@@ -51,3 +51,4 @@ class BrandKitStore:
     def list_all(self) -> list[str]:
         return sorted(p.stem for p in self.root.glob("*.json"))
 
+
