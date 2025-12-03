@@ -1,0 +1,19 @@
+{
+  "id": "bk_streetwear",
+  "name": "Streetwear Reference",
+  "palette_hex": ["#000000", "#FFFFFF", "#FF6B00", "#3B3B3B"],
+  "style_keywords": [
+    "bold",
+    "graphic",
+    "high contrast",
+    "minimalist",
+    "geometric"
+  ],
+  "forbidden_keywords": [
+    "photorealistic",
+    "gradient",
+    "watercolor",
+    "soft"
+  ],
+  "notes": "Reference brand kit for testing screen-print constraints. Limited 4-color palette, sharp graphic style."
+}
