@@ -48,3 +48,4 @@ export function useGenerate(client: SpiritClient): UseGenerateState {
 
   return { loading, error, design, generate, reset };
 }
+
