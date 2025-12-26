@@ -12,3 +12,4 @@ export type {
   Placement,
   SpiritClientConfig,
 } from "./types";
+
