@@ -49,3 +49,4 @@ The hook is opinionated: it keeps loading, error, and design state in one place,
 - **Real-time generation streaming**: Replicate doesn't support it for FLUX yet, and faking it server-side wasn't worth the complexity.
 - **Mockup compositing in the browser**: The `buildMockupOverlay` helper returns geometry only. Actual compositing (drawing the design onto a garment image) is left to the consumer's canvas or to the print provider.
 - **Server-side caching of designs**: Designs are returned as base64 in the response and the consumer is expected to store them. We may add a designs index in a later release.
+
