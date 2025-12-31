@@ -37,3 +37,4 @@ def test_expand_negative_prompt_includes_print_blockers():
     result = expand("anything", config)
     assert "photorealistic" in result.negative_prompt
     assert "watermark" in result.negative_prompt
+
