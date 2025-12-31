@@ -62,3 +62,4 @@ def test_generate_rejects_empty_prompt():
     client = TestClient(create_app(generator=_stub_generator()))
     r = client.post("/generate", json={"prompt": ""})
     assert r.status_code == 422
+
