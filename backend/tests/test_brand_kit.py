@@ -44,3 +44,4 @@ def test_brand_kit_store_list_all():
         store.save(BrandKit(id="b", name="b"))
         all_ids = store.list_all()
         assert all_ids == ["a", "b"]
+
